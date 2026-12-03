@@ -18221,7 +18221,7 @@ You looted WinterBloom for $2,881,512, 2,510 FMJ & 11,962 JHP bullets, a M82A1, 
 JHP
 
 You looted Hypee for $200,000,000, 100,000 FMJ & 100,000 JHP bullets, a M82A1, and 3 credits.
-Shot 50k FMJ
+Shot 50k FMJ @ Hypee
 
 You looted _-og-_ for $4,218,429, 6,459 FMJ & 8,346 JHP bullets, a M82A1, and 2 credits.
 
@@ -18233,7 +18233,7 @@ You looted muckaa for $3,590,664, 2,001 FMJ & 2,042 JHP bullets, a M82A1, and 3 
 
 Grief.
 shot 999bullets they died
-200m loot 500m stock 100k each bullets
+200m loot 500m stock 100k each bullets from Grief.
 
 You looted xtp for $4,090,000, 3,204 FMJ & 4,460 JHP bullets, a M82A1, and 4 credits.
 
